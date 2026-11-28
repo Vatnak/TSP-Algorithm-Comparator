@@ -60,7 +60,7 @@ The project is designed to use Python's standard library where possible.
 ## 5. Project Structure
 
 ```text
-tsp-algorithm-comparator/
+TSP-Project-DataStructure/
 │
 ├── main.py
 ├── data.py
@@ -69,10 +69,22 @@ tsp-algorithm-comparator/
 ├── benchmark.py
 │
 ├── datasets/
+│   ├── small_5.json
+│   ├── small_8.json
+│   ├── small_10.json
+│   ├── large_20.json
+│   ├── large_50.json
+│   └── large_100.json
 ├── tests/
+│   ├── test_brute_force.py
+│   └── test_nearest_neighbor.py
 ├── results/
+│   ├── benchmark_results.csv
 │   └── graphs/
 ├── docs/
+│   ├── Instruction/
+│   └── report/
+├── Slide/
 │
 ├── README.md
 ├── requirements.txt
@@ -91,7 +103,8 @@ tsp-algorithm-comparator/
 | `datasets/` | Prepared JSON datasets with 5, 8, 10, 20, 50 and 100 cities |
 | `tests/` | Unit tests for the algorithms |
 | `results/` | Benchmark table (`benchmark_results.csv`) and graphs (`graphs/`) |
-| `docs/` | Project instructions and report |
+| `docs/` | Project instructions (`Instruction/`) and research report (`report/`) |
+| `Slide/` | Presentation slides (PDF) |
 
 ## 6. Requirements
  
