@@ -153,7 +153,7 @@ def save_graphs(rows):
         matplotlib.use("Agg")  # save to files, no window needed
         import matplotlib.pyplot as plt
     except ImportError:
-        print("matplotlib is not installed, skipping graphs. Run: pip install -r requirments.txt")
+        print("matplotlib is not installed, skipping graphs. Run: pip install -r requirements.txt")
         return
 
     GRAPH_DIR.mkdir(parents=True, exist_ok=True)
