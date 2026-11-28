@@ -95,7 +95,7 @@ tsp-algorithm-comparator/
 
 ## 6. Requirements
  
-- Python 3.8 or newer
+- Python 3.9 or newer
 - The main program uses only the Python standard library, so nothing needs to be installed to run it.
 - `matplotlib` is only needed for the graphs in the performance analysis:
 ```bash
