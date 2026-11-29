@@ -291,7 +291,7 @@ The benchmark runs both algorithms on every dataset in `datasets/`, checks every
 
 ```bash
 pip install -r requirements.txt     # only needed for the graphs
-python benchmark.py --extra
+python benchmark.py
 ```
 
 - `--extra` also tests 4, 6, 7 and 9 cities so the growth of Brute Force is easier to see.
